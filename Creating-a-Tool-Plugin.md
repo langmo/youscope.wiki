@@ -67,4 +67,9 @@ You can now start to edit the user interface of the tool, by changing the conten
 ## Compiling the tool and creating the .jar file.
 After you have finished modifying the source code of your tool, press _File_->_Export_. Select _Java_->_JAR file_ and press _Next_. Select the project containing your tool. The whole project! Select as the path in the export destination a file named `my-first-tool.jar` in the YouScope plugins directory, e.g. `C:\Program Files\YouScope\plugins\my-first-tool.jar`. Press two times _Next_. Select _Use existing manifest from workspace_ and press _Browse_. Select the manifest file of your project, e.g. _my-first-project_->_META-INF_->_MANIFEST.MF_. Press _Finish_.
 
-You successfully compiled your tool. Note: For the tool to show up in YouScope, you have to restart YouScope.
+You successfully compiled your tool. Note: For the tool to show up in YouScope, you have to restart YouScope. Besides the information provided in the template project, we recommend taking a look at the sources of already existing plugins, ideally at plugins implementing a similar functionality as you are planning to implement.
+
+As a last remark: while you can
+
+## Share your plugin!
+Without question, you are becoming the "owner" of your new YouScope plugin. Nevertheless, if your plugin implements some functionality of general interest (i.e. something somebody else might also want to use), you might consider providing us with the source code of the plugin such that we can integrate it into the official YouScope releases. Either send us a pull request via git, or just write us a mail: [info@youscope.org](mailto:info@youscope.org). Due to legal reasons, you also have to provide us with sufficient rights to use your tool, which typically requires that you put your project under the GNU general public license, or a license compatible therewith. This, of course, also requires that you have the corresponding rights yourself. If you are unsure, contact us.
