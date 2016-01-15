@@ -1,4 +1,6 @@
 # General
+In this tutorial, we assume you have already downloaded the [YouScope sources](https://github.com/langmo/youscope/wiki/Downloading-YouScope-Sources) and [set-up Eclipse](https://github.com/langmo/youscope/wiki/Setting-up-Eclipse) successfully. All specific descriptions are given with respect to the English version of Eclipse Release 4.5.0 ("Mars"). We expect future releases of Eclipse to not differ significantly.
+
 YouScope can be extended nearly everywhere, allowing to seamlessly incorporate new functionality which can even interact with parts of YouScope already existing, without the need to modify these parts.
 
 A tool represents a special type of plugin, intended to provide small functionality typically used before starting a measurement. Different to measurements, tools are not intended for actual data collection. A tool might e.g. implement functionality to set directly the flow rate of a microfluidic pump, take an image and display it (i.e. similar to the LiveStream), or manipulate the state of some devices directly (similar to the Device Manager). Therefore, a tool provides a user interface.
