@@ -1,0 +1,1 @@
+Of all shared execution job with the same ID defined in a measurement, only the child jobs of a certain number is executed every iteration. The job ensures that the child jobs of all shared execution jobs are executed equally often.
