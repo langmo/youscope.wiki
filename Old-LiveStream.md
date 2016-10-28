@@ -1,0 +1,1 @@
+Old and deprecated implementation of the LiveStream. Displays the current camera image, with an option to change channel, exposure time and similar.
