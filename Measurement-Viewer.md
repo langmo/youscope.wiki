@@ -1,0 +1,1 @@
+Displays the images taken in a finished experiment. Provides a user interface to quickly visualize all images taken at a given position and channel, with the option to adjust the contrast.
