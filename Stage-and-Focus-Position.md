@@ -1,0 +1,1 @@
+Allows to directly change stage and focus position.
