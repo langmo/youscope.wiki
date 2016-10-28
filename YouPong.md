@@ -1,0 +1,1 @@
+Easter egg, representing a re-implementation of the classical pong game in which two users can compete against one another by moving their paddles with the stage or focus control hardware. Additionally displays the current camera image as a live-stream in the background.
