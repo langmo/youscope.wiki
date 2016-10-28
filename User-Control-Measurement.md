@@ -1,0 +1,1 @@
+Measurement in which the stage and focus position, as well as the channel is set by the user. Thus, images at different positions can be taken, and are automatically saved using the standard measurement save settings.
