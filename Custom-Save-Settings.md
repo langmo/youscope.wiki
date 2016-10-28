@@ -1,0 +1,1 @@
+A tool to define the setup of the directory structure and file and directory names in which YouScope saves measurement images and meta-data.
