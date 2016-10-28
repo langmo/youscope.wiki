@@ -1,0 +1,1 @@
+Uses a software autofocus algorithm to find and set the optimal focal position
