@@ -1,0 +1,1 @@
+Displays a message in form of a dialog to the user, and waits until the user acknowledges the dialog. Useful to schedule manual user interventions during a measurement.
