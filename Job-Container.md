@@ -1,0 +1,1 @@
+A job containing other jobs for grouping. The child-jobs are executed in the given order whenever the composite job is executed.
