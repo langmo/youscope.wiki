@@ -1,0 +1,1 @@
+Environment to script the microscope/Youscope's behavior using one of the supported script languages, e.g. Matlab or JavaScript.
