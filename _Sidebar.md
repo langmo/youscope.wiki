@@ -5,7 +5,7 @@
 * [Multi-Color-Stream](Multi-Color-Stream)
 * [SLIM-Identification](SLIM-Identification)
 * [YouPong](YouPong)
-* [Multi-Camera-_--Color-Stream](Multi-Camera-_--Color-Stream)
+* [Multi-Camera & Color-Stream](Multi-Camera-_--Color-Stream)
 * [Multi-Camera-Stream](Multi-Camera-Stream)
 * [Custom-Jobs](Custom-Jobs)
 * [Custom-Microplates](Custom-Microplates)
