@@ -1,0 +1,1 @@
+Automatically sets SLIM settings and takes four images at different phase shifts needed to generate a SLIM image. At least one "Reflector" device and one camera must be installed. After taking four images, the mask and phase shifts are set to zero.
