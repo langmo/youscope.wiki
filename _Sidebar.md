@@ -61,3 +61,8 @@
 * [Wait-for-user](Wait-for-user)
 * [Wait-since-last-action](Wait-since-last-action)
 * [Z-Stack](Z-Stack)
+
+#Developer
+* [Creating-a-Tool-Plugin](Creating-a-Tool-Plugin)
+* [Downloading-YouScope-Sources](Downloading-YouScope-Sources)
+* [Setting-up-Eclipse](Setting-up-Eclipse)
