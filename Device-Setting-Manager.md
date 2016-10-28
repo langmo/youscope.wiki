@@ -1,0 +1,1 @@
+Allows to directly change the settings of the microscope hardware, e.g. to open or close shutters, change stage positions, and similar.
