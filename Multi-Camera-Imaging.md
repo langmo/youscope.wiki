@@ -1,0 +1,1 @@
+Uses several cameras to simultanuously take several images. Requires that the number of pixels per image and the number of bytes per pixel are equal for each camera. Experimental.
