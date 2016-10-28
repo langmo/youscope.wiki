@@ -1,0 +1,1 @@
+Allows to live modify its child-jobs, that is, either to change the configuration of the child jobs, to add or delete child jobs, or to (temporarily) deactivate the execution of the child jobs.
