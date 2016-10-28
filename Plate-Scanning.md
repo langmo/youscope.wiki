@@ -1,0 +1,1 @@
+Executes jobs on a rectangular x/y-grid. For example, images can be taken at every grid position, and the resulting images can be stitched together using a 3rd party algorithm (stitching is not part of the job).
