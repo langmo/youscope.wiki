@@ -29,7 +29,7 @@
 * [Composed-Imaging Measurement](Composed-Imaging-Measurement)
 
 #Jobs
-* [Imaging Job](Imaging)
+* [Imaging](Imaging)
 * [Auto-Focus](Auto-Focus)
 * [Cell Detection](Cell-Detection)
 * [Composed Imaging](Composed-Imaging)
@@ -41,7 +41,6 @@
 * [Execute and Wait](Execute-and-Wait)
 * [Fluigent Control](fluigent-control)
 * [Focussing](Focussing)
-* [Imaging](Imaging)
 * [Job Container](Job-Container)
 * [Live-Modifiable Job](Live-Modifiable-Job)
 * [Microplate](Microplate)
