@@ -1,0 +1,1 @@
+Displays the current images of multiple cameras next to one another.
