@@ -1,0 +1,1 @@
+Waits for a given amount of time.
