@@ -1,0 +1,1 @@
+Allows to directly set the flow rates of a Nemesys syringe pump system.
