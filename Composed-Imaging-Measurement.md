@@ -1,0 +1,1 @@
+Takes partly overlapping images on a rectangular grid, such that the resulting images can be stitched together using a 3rd party algorithm (stitching is not part of the measurement).
