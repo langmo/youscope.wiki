@@ -1,0 +1,1 @@
+A tool to define custom (generalized) microplates, which might either represent real microplates, or similar objects like microfluidic channel. A microplate consists of several wells, and can be used to automatically configure the positions at which images are taken in a microplate measurement.
