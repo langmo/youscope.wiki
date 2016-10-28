@@ -1,0 +1,1 @@
+Changes the focus position for a given offset, takes an image and changes the focus position back.
