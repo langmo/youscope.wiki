@@ -1,1 +1,0 @@
-Takes an image in a given channel, using a given exposure, and saves the image to disk.
