@@ -1,0 +1,1 @@
+Successively takes images in up to three different channels, and overlays the individual images as an overlay image where each channel is represented by a different colors.
