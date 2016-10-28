@@ -1,0 +1,1 @@
+Measures the time span since any job with the same action ID was last executed, independently of the well/position it was executed in. If the time span is lower than a user-defined time period, it waits for the remaineder of the period. Useful to precisely schedule events over several positions.
