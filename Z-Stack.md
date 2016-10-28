@@ -1,0 +1,1 @@
+Takes images at different focal positions, realizing a stack of images which might e.g. be used to generate 3D images.
