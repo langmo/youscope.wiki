@@ -1,0 +1,1 @@
+Sets a set of device settings, that is, changes one or more hardware settings of the microscope.
