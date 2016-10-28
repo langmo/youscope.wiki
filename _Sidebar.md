@@ -1,6 +1,12 @@
 #Measurements
 * [Multi-Cam-Imaging](Multi-Cam-Imaging)
 * [Cell-Detection](Cell-Detection)
+* [Composed-Imaging-Measurement](Composed-Imaging-Measurement)
+* [Continuous-Imaging-Measurement](Continuous-Imaging-Measurement)
+* [Microplate-Measurement](Microplate-Measurement)
+* [Simple-Measurement](Simple-Measurement)
+* [Task-Measurement](Task-Measurement)
+* [User-Control-Measurement](User-Control-Measurement)
 
 #Jobs
 * [Imaging Job](Imaging)
